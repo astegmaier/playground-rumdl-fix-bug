@@ -1,2 +1,5 @@
 node_modules/
 .rumdl_cache/
+# pnpm 11 regenerates this on every `pnpm add` when minimum-release-age is
+# set. We don't need it tracked — the lockfile is the source of truth.
+pnpm-workspace.yaml
