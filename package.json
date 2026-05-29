@@ -1,5 +1,5 @@
 {
-  "name": "rumdl-fix-bug-repro",
+  "name": "playground-rumdl-fix-bug",
   "private": true,
   "version": "0.0.0",
   "description": "Minimal reproduction of rumdl 0.2.3 check/fix disagreement",
