@@ -1,0 +1,99 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      rumdl:
+        specifier: 0.2.3
+        version: 0.2.3
+
+packages:
+
+  '@rumdl/cli-darwin-arm64@0.2.3':
+    resolution: {integrity: sha512-r824Xxd6On4ng18ZX03vFVFDSMFGOdtGsqF2f9YdbRLT/aLdnBV7OkffOfk4YkCg/dY7Plip6zJtsJOg+YUEYA==}
+    engines: {node: '>=18.0.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rumdl/cli-darwin-x64@0.2.3':
+    resolution: {integrity: sha512-cd0Kne32DF5gaKn/U1BmVisJKnAfzV6swoC+DMKn568qOjtJ0u5znRMRSebznWdJSyl8jhVZ8a40qcwTGdmTPQ==}
+    engines: {node: '>=18.0.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rumdl/cli-linux-arm64-musl@0.2.3':
+    resolution: {integrity: sha512-9DLLqG3OzpcCQwPKH/vWHrzk95PZ8Dg9+WswEMpufz1VqD9l915ajjTFJiN6ncfOIbCRC2RbYYi6/GKNBs+MSQ==}
+    engines: {node: '>=18.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rumdl/cli-linux-arm64@0.2.3':
+    resolution: {integrity: sha512-6TlcFZLzxzoRCYNpbqQSAJjyD1Nj6hdT3KshcLGojWIS/7+f2NiGhxR+yMFx3vin+XWbZidh58n5NzkXmB9oPg==}
+    engines: {node: '>=18.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rumdl/cli-linux-x64-musl@0.2.3':
+    resolution: {integrity: sha512-p1iH7Bxr9Vl56FIWMfd3qMDHCbMjCa3qQSvQR2f7+qjlxiP/8XAyeA5ro8OUqvw11Z1nS0hR3KlJ1QpN9kxK9Q==}
+    engines: {node: '>=18.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rumdl/cli-linux-x64@0.2.3':
+    resolution: {integrity: sha512-8V4t2hy829ihinfkiAzuwZBbN43rqL15cSWHRns8pqWp/X3mVzO39SxVN+ekOHh5OURjZZP3pDoK9TGzcSyVgQ==}
+    engines: {node: '>=18.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rumdl/cli-win32-x64@0.2.3':
+    resolution: {integrity: sha512-85i04SsLNXDy0A6fM/4JGMxJRTNl7uycjQRw4kHBQMR3KR8VUsrCxfoIJY+OnLoz1j2mklNYt1OoZjWBwQ9kCw==}
+    engines: {node: '>=18.0.0'}
+    cpu: [x64]
+    os: [win32]
+
+  rumdl@0.2.3:
+    resolution: {integrity: sha512-FqNtE+qMdKsWhtdNQOGrGbhiSrCH0P75qZ3mzCykjps3wz2Nf9zHvp2z7h4GDzNg3Hq9OCNqDVnOsKpWrLL80g==}
+    engines: {node: '>=18.0.0'}
+    hasBin: true
+
+snapshots:
+
+  '@rumdl/cli-darwin-arm64@0.2.3':
+    optional: true
+
+  '@rumdl/cli-darwin-x64@0.2.3':
+    optional: true
+
+  '@rumdl/cli-linux-arm64-musl@0.2.3':
+    optional: true
+
+  '@rumdl/cli-linux-arm64@0.2.3':
+    optional: true
+
+  '@rumdl/cli-linux-x64-musl@0.2.3':
+    optional: true
+
+  '@rumdl/cli-linux-x64@0.2.3':
+    optional: true
+
+  '@rumdl/cli-win32-x64@0.2.3':
+    optional: true
+
+  rumdl@0.2.3:
+    optionalDependencies:
+      '@rumdl/cli-darwin-arm64': 0.2.3
+      '@rumdl/cli-darwin-x64': 0.2.3
+      '@rumdl/cli-linux-arm64': 0.2.3
+      '@rumdl/cli-linux-arm64-musl': 0.2.3
+      '@rumdl/cli-linux-x64': 0.2.3
+      '@rumdl/cli-linux-x64-musl': 0.2.3
+      '@rumdl/cli-win32-x64': 0.2.3

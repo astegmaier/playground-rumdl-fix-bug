@@ -1,0 +1,14 @@
+{
+  "name": "rumdl-fix-bug-repro",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Minimal reproduction of rumdl 0.2.3 check/fix disagreement",
+  "scripts": {
+    "rumdl:check": "rumdl check .",
+    "rumdl:fmt-diff": "rumdl fmt --diff .",
+    "rumdl:fix": "rumdl check --fix ."
+  },
+  "devDependencies": {
+    "rumdl": "0.2.3"
+  }
+}
