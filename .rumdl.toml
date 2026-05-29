@@ -1,2 +1,5 @@
 [global]
 # Defaults; no rules disabled. The bug reproduces with stock rumdl.
+# README.md is excluded so its own example blocks don't pollute the demo
+# output documented in the README itself.
+exclude = ["README.md"]
